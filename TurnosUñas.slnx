@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AccesoDatos/Datos.csproj" Id="40d25747-394f-4d8d-b0b5-01ec094c970f" />
+  <Project Path="DominioTurnos/DominioTurnos.csproj" Id="2f3cea98-ffee-4952-8775-92f066509a7b" />
+  <Project Path="NegocioTurnos/NegocioTurnos.csproj" Id="ce81b1d8-be09-4ec3-85a9-e890b5ec0500" />
+  <Project Path="TurnosUñas/TurnosUñas.csproj" Id="f5c1a737-4b93-4d8d-894e-017cc407a6d2" />
+</Solution>
